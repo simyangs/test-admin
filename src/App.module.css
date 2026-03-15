@@ -1,0 +1,53 @@
+/* App.module.css */
+.mainBackground {
+  background-color: #f8f9fa;
+}
+
+.tabContainer {
+  background-color: #e9ecef;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.tabList {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 4px;
+  padding: 4px 4px 0 4px;
+  border-bottom: none;
+}
+
+.tabItem {
+  background-color: #dee2e6;
+  border-bottom: none;
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: background-color 0.2s;
+}
+
+.tabItem[data-active] {
+  background-color: #ffffff !important;
+}
+
+.scrollButton {
+  background-color: #e9ecef;
+  border: none;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  padding: 0 5px;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.scrollButton:hover {
+  background-color: #dee2e6;
+}
+
+.panelContent {
+  background-color: #ffffff;
+  flex: 1;
+  padding: 20px;
+}

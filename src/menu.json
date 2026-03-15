@@ -1,0 +1,23 @@
+[
+  {
+    "id": "dashboard",
+    "title": "대시보드",
+    "icon": "IconLayoutDashboard",
+    "component": "Dashboard",
+    "roles": ["admin", "user"]
+  },
+  {
+    "id": "users",
+    "title": "사용자 관리",
+    "icon": "IconUsers",
+    "component": "operation/UserList",
+    "roles": ["admin"]
+  },
+  {
+    "id": "menus",
+    "title": "메뉴 관리",
+    "icon": "IconShieldCheck",
+    "component": "operation/MenuList",
+    "roles": ["admin"]
+  }
+]
